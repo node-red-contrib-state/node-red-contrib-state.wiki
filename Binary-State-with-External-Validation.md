@@ -4,7 +4,7 @@ Binary state is commonly represented of as one of two values - on/off, true/fals
 
 When using binary state for automation, good practice suggests performing _external validation_ for critical inputs and outputs. 
 
-For example, input from a heater may be used to set the _isHeaterOn_ state, with external validation added based on subsequent temperature readings.
+For example, input from a heater may be used to set the _isHeaterOn_ logical state, with external validation added based on subsequent temperature readings.
 
 States following this convention are named as binary, but define the value as:
 
