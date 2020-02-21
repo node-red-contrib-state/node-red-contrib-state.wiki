@@ -1,4 +1,4 @@
-### A convention for representing binary state with external validation
+### A convention for representing binary state with confidence
 
 Binary state is commonly represented of as one of two values - on/off, true/false, yes/no, 0/1.
 
