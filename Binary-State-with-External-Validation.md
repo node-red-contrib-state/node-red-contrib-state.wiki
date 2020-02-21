@@ -1,6 +1,6 @@
 ### A convention for representing binary state with confidence
 
-Binary state is commonly represented of as one of two values - on/off, true/false, yes/no, 0/1.
+Binary state is commonly represented as one of two values - on/off, true/false, yes/no, 0/1.
 
 When using binary state for automation, good practice suggests performing _external validation_ for critical inputs and outputs. 
 
