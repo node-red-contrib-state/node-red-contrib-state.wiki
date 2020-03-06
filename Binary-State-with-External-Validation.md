@@ -21,8 +21,8 @@ A consistent pattern starts with setting a state in either 0.66 or 0.33 until it
 externally validated, either increasing or decreasing the value based on 
 the number of external validations, and the quality of those validations.
 
-If states decay over time, they can increase to 0.65 or decrease to 0.34 
-but generally don't expand outside of that range without external validation.
+If confidence decays over time, the value can increase to 0.65 or decrease to 0.34 
+but generally shouldn't extend outside of that range without external validation.
 
 Ranges
 
